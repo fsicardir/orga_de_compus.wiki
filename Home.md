@@ -1,6 +1,16 @@
-Welcome to the orga_de_compus wiki!
+### Grupo 12  
+Francisco Sicardi, 99390  
+Juan Pablo Rombolá, 97131  
+
+***
+
 
 ### TP0
-Enunciado: https://campus.fi.uba.ar/mod/resource/view.php?id=193103
-
+Enunciado: https://campus.fi.uba.ar/mod/resource/view.php?id=193103  
 Informe: https://es.overleaf.com/read/frvgcgxqdhnm
+
+***
+
+### TP1
+Enunciado: https://campus.fi.uba.ar/mod/resource/view.php?id=197975  
+Informe: https://es.overleaf.com/read/kvmcstpcnfgb
