@@ -14,3 +14,8 @@ Informe: https://es.overleaf.com/read/frvgcgxqdhnm
 ### TP1
 Enunciado: https://campus.fi.uba.ar/mod/resource/view.php?id=197975  
 Informe: https://es.overleaf.com/read/kvmcstpcnfgb
+***
+
+### TP2
+Enunciado: https://campus.fi.uba.ar/mod/resource/view.php?id=202653  
+Informe: -
